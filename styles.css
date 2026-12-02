@@ -227,67 +227,126 @@ a {
     letter-spacing: 3px;
 }
 
+
 /* СЕКЦІЇ */
 
 .section {
-    padding: 90px 0;
+    padding: 105px 0;
 }
 
 .section h2,
 .order-section h2 {
-    font-size: 38px;
-    letter-spacing: -1px;
+    font-size: clamp(32px, 4vw, 43px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
     margin-bottom: 25px;
 }
 
 .section-description {
-    max-width: 680px;
+    max-width: 700px;
     color: #687067;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+#about {
+    position: relative;
+    overflow: hidden;
+}
+
+#about::after {
+    content: "PRINT";
+    position: absolute;
+    right: 5%;
+    bottom: -35px;
+    font-size: clamp(100px, 18vw, 220px);
+    font-weight: 900;
+    letter-spacing: -12px;
+    color: rgba(128, 173, 50, 0.045);
+    pointer-events: none;
+}
+
+#about .container {
+    position: relative;
+    z-index: 1;
 }
 
 .section-light {
     background: #eeefe8;
 }
 
-/* КАРТКИ */
+#services .eyebrow,
+#catalog .eyebrow {
+    margin-bottom: 18px;
+}
+
+
+
+/* КАРТКИ ПОСЛУГ */
 
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-top: 40px;
+    gap: 25px;
+    margin-top: 45px;
 }
 
 .service-card {
+    position: relative;
     background: #ffffff;
-    padding: 30px;
-    border-radius: 7px;
-    min-height: 210px;
-    transition: 0.3s;
+    padding: 35px 30px;
+    border-radius: 12px;
+    min-height: 230px;
+    border: 1px solid #e9ece4;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.service-card:hover,
-.product-card:hover {
-    transform: translateY(-5px);
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(32, 40, 32, 0.09);
 }
 
 .card-number {
-    color: #8abf35;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 10px;
+    background: #edf4e4;
+    color: #739e35;
     font-weight: bold;
-    font-size: 13px;
-}
-
-.service-card h3 {
-    margin: 22px 0 12px;
-    font-size: 19px;
-}
-
-.service-card p,
-.product-info p {
-    color: #777f74;
     font-size: 14px;
 }
 
+.service-card h3 {
+    margin: 25px 0 12px;
+    font-size: 20px;
+    letter-spacing: -0.4px;
+}
+
+.service-card p {
+    color: #777f74;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.service-card::after {
+    content: "";
+    position: absolute;
+    right: -35px;
+    bottom: -45px;
+    width: 110px;
+    height: 110px;
+    border: 1px solid #dce9c9;
+    border-radius: 50%;
+    transition: transform 0.4s ease;
+}
+
+.service-card:hover::after {
+    transform: scale(1.5);
+}
 
 /* КАТАЛОГ */
 
@@ -383,69 +442,114 @@ a {
 }
 
 
+
 /* ФОРМА ЗАМОВЛЕННЯ */
 
 .order-section {
-    background: #202d25;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(183, 228, 91, 0.10), transparent 30%),
+        #202d25;
     color: #ffffff;
+    padding: 110px 0;
 }
 
 .order-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 70px;
+    gap: 80px;
     align-items: start;
 }
 
-.order-section > .container > div p:not(.eyebrow) {
+.order-section .eyebrow {
+    color: #b7e45b;
+}
+
+.order-section h2 {
+    font-size: clamp(35px, 4vw, 48px);
+    margin-bottom: 25px;
+}
+
+.order-content > div > p:not(.eyebrow) {
     color: #c0c9bd;
-    max-width: 400px;
+    max-width: 420px;
+    line-height: 1.8;
 }
 
 .order-form {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 12px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
 }
 
 .order-form label {
     font-size: 13px;
-    margin-top: 8px;
+    font-weight: bold;
+    color: #e0e8dc;
+    margin-top: 7px;
 }
 
 .order-form input,
 .order-form select,
 .order-form textarea {
     width: 100%;
-    padding: 13px;
+    padding: 14px 15px;
     border: 1px solid #566357;
-    border-radius: 5px;
-    background: #ffffff;
+    border-radius: 7px;
+    background: #f8f8f3;
     color: #202820;
     font: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+    outline: none;
+    border-color: #b7e45b;
+    box-shadow: 0 0 0 3px rgba(183, 228, 91, 0.15);
 }
 
 .order-form textarea {
     resize: vertical;
+    min-height: 110px;
 }
 
 .order-form .button {
-    margin-top: 12px;
+    margin-top: 15px;
+    width: 100%;
+    padding: 16px;
+    font-size: 15px;
 }
 
 .form-status {
     color: #b7e45b;
-    font-size: 14px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 5px;
 }
 
 /* ПІДВАЛ */
 
+
+/* ПІДВАЛ */
+
 .footer {
-    padding: 25px 0;
+    padding: 32px 0;
     background: #17211b;
     color: #aeb8ad;
     font-size: 13px;
     text-align: center;
+    border-top: 1px solid rgba(183, 228, 91, 0.2);
+}
+
+.footer p {
+    letter-spacing: 0.4px;
+    line-height: 1.8;
 }
 
 /* АДАПТАЦІЯ ДЛЯ ПЛАНШЕТІВ І ТЕЛЕФОНІВ */
@@ -511,5 +615,161 @@ a {
 
     .nav-button {
         font-size: 12px;
+    }
+}
+
+
+/* РОЗШИРЕНИЙ КАТАЛОГ */
+
+.catalog-controls {
+    display: flex;
+    gap: 15px;
+    margin: 35px 0;
+}
+
+.catalog-controls input,
+.catalog-controls select {
+    padding: 14px 17px;
+    border: 1px solid #dfe4d8;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #202820;
+    font: inherit;
+    font-size: 14px;
+}
+
+.catalog-controls input {
+    flex: 1;
+    min-width: 0;
+}
+
+.catalog-controls select {
+    min-width: 220px;
+    cursor: pointer;
+}
+
+.catalog-controls input:focus,
+.catalog-controls select:focus {
+    outline: none;
+    border-color: #8abf35;
+    box-shadow: 0 0 0 3px rgba(138, 191, 53, 0.12);
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.catalog-grid .product-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.catalog-grid .product-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.product-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #7a9f42;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.product-visual {
+    position: relative;
+}
+
+.product-visual span {
+    position: relative;
+    z-index: 1;
+}
+
+.visual-blue {
+    background: #d6e5ed;
+    color: #416c85;
+}
+
+.visual-purple {
+    background: #e4dced;
+    color: #795b96;
+}
+
+.visual-yellow {
+    background: #f1e9c9;
+    color: #92772b;
+}
+
+.visual-red {
+    background: #edd9d5;
+    color: #a75c50;
+}
+
+.visual-teal {
+    background: #d3e9e2;
+    color: #397b68;
+}
+
+.visual-pink {
+    background: #f0dce6;
+    color: #a35d7d;
+}
+
+.product-order {
+    margin-top: auto;
+    padding: 0;
+    padding-top: 20px;
+    border: none;
+    background: transparent;
+    color: #6d9b29;
+    font: inherit;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.product-order:hover {
+    color: #405f1c;
+    transform: translateX(5px);
+}
+
+.catalog-empty {
+    padding: 35px 15px;
+    color: #777f74;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+@media (max-width: 800px) {
+    .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .catalog-controls {
+        flex-direction: column;
+    }
+
+    .catalog-controls select {
+        width: 100%;
+    }
+}
+
+@media (max-width: 550px) {
+    .catalog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalog-controls input,
+    .catalog-controls select {
+        width: 100%;
     }
 }
