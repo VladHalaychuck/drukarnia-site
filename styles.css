@@ -49,15 +49,17 @@ a {
 /* ШАПКА САЙТУ */
 
 .header {
-    background: #ffffff;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(12px);
     border-bottom: 1px solid #e9e9e2;
+    box-shadow: 0 3px 15px rgba(32, 40, 32, 0.04);
     position: sticky;
     top: 0;
     z-index: 100;
 }
 
 .navigation {
-    min-height: 76px;
+    min-height: 82px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -65,9 +67,14 @@ a {
 }
 
 .logo {
-    font-size: 23px;
+    font-size: 25px;
     font-weight: 900;
-    letter-spacing: -1px;
+    letter-spacing: -1.5px;
+    transition: transform 0.25s ease;
+}
+
+.logo:hover {
+    transform: scale(1.04);
 }
 
 .logo span {
@@ -76,28 +83,49 @@ a {
 
 .navigation nav {
     display: flex;
-    gap: 27px;
+    gap: 30px;
 }
 
 .navigation nav a {
+    position: relative;
     font-size: 14px;
-    transition: 0.2s;
+    font-weight: 600;
+    color: #4f594d;
+    transition: color 0.25s ease;
+}
+
+.navigation nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #8abf35;
+    transition: width 0.25s ease;
 }
 
 .navigation nav a:hover {
     color: #80ad32;
 }
 
-.nav-button {
-    padding: 10px 17px;
-    border: 1px solid #202820;
-    border-radius: 5px;
-    font-size: 13px;
-    font-weight: bold;
+.navigation nav a:hover::after {
+    width: 100%;
 }
 
-/* ГОЛОВНИЙ ЕКРАН */
+.nav-button {
+    padding: 11px 19px;
+    border: 1px solid #202820;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all 0.25s ease;
+}
 
+.nav-button:hover {
+    background: #202820;
+    color: #ffffff;
+}
 
 /* ГОЛОВНИЙ ЕКРАН */
 
