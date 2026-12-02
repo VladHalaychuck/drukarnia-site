@@ -1,1 +1,182 @@
 
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Друкарня — якісний друк поліграфічної продукції.">
+    <title>Print Studio — Друкарня</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navigation">
+            <a href="#" class="logo">PRINT<span>STUDIO</span></a>
+
+            <nav>
+                <a href="#about">Про нас</a>
+                <a href="#services">Послуги</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#contacts">Контакти</a>
+            </nav>
+
+            <a href="#order" class="nav-button">Замовити друк</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="eyebrow">ВАША ІДЕЯ — НАШ ДРУК</p>
+                    <h1>Друкуємо ідеї.<br><span>Створюємо якість.</span></h1>
+                    <p class="hero-description">
+                        Поліграфічна продукція для бізнесу, навчання
+                        та особистих потреб. Якість, якій можна довіряти.
+                    </p>
+                    <a href="#catalog" class="button">Переглянути каталог</a>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-card-inner">
+                        <span>PRINT</span>
+                        <strong>YOUR<br>IDEAS.</strong>
+                        <p>CREATIVE PRINT STUDIO</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container">
+                <p class="eyebrow">ХТО МИ</p>
+                <h2>Про нашу друкарню</h2>
+                <p class="section-description">
+                    Ми пропонуємо послуги друку поліграфічної продукції
+                    для приватних клієнтів та організацій. Допомагаємо
+                    втілювати ідеї у якісні друковані матеріали.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-light" id="services">
+            <div class="container">
+                <p class="eyebrow">ЩО МИ РОБИМО</p>
+                <h2>Наші послуги</h2>
+
+                <div class="cards">
+                    <article class="service-card">
+                        <span class="card-number">01</span>
+                        <h3>Цифровий друк</h3>
+                        <p>Друк невеликих і середніх тиражів продукції.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="card-number">02</span>
+                        <h3>Широкоформатний друк</h3>
+                        <p>Друк плакатів, постерів та рекламних матеріалів.</p>
+                    </article>
+
+                    <article class="service-card">
+                        <span class="card-number">03</span>
+                        <h3>Післядрукарська обробка</h3>
+                        <p>Різання, ламінування та підготовка готової продукції.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="catalog">
+            <div class="container">
+                <p class="eyebrow">НАША ПРОДУКЦІЯ</p>
+                <h2>Каталог продукції</h2>
+
+                <div class="cards">
+                    <article class="product-card">
+                        <div class="product-visual visual-green">01</div>
+                        <div class="product-info">
+                            <h3>Візитки</h3>
+                            <p>Стильні візитки для вашого бізнесу.</p>
+                            <a href="#order">Замовити →</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-visual visual-orange">02</div>
+                        <div class="product-info">
+                            <h3>Флаєри</h3>
+                            <p>Рекламні матеріали для привернення уваги.</p>
+                            <a href="#order">Замовити →</a>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <div class="product-visual visual-dark">03</div>
+                        <div class="product-info">
+                            <h3>Плакати</h3>
+                            <p>Яскраві плакати різних форматів.</p>
+                            <a href="#order">Замовити →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section order-section" id="order">
+            <div class="container order-content">
+                <div>
+                    <p class="eyebrow">ЗАМОВЛЕННЯ</p>
+                    <h2>Маєте ідею?<br>Обговорімо її!</h2>
+                    <p>Залиште заявку, і ми зможемо обговорити деталі вашого замовлення.</p>
+                </div>
+
+                <form id="orderForm" class="order-form">
+                    <label for="name">Ваше ім'я</label>
+                    <input type="text" id="name" name="name" placeholder="Введіть ім'я" required>
+
+                    <label for="phone">Телефон або електронна пошта</label>
+                    <input type="text" id="phone" name="phone" placeholder="Ваші контакти" required>
+
+                    <label for="product">Що бажаєте замовити?</label>
+                    <select id="product" name="product" required>
+                        <option value="">Оберіть продукцію</option>
+                        <option>Візитки</option>
+                        <option>Флаєри</option>
+                        <option>Плакати</option>
+                        <option>Інше</option>
+                    </select>
+
+                    <label for="message">Деталі замовлення</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="Опишіть ваше замовлення"></textarea>
+
+                    <button type="submit" class="button">Надіслати заявку</button>
+                    <p id="formStatus" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="section" id="contacts">
+            <div class="container">
+                <p class="eyebrow">МИ НА ЗВ'ЯЗКУ</p>
+                <h2>Контактна інформація</h2>
+                <p class="section-description">
+                    Телефон: +380 XX XXX XX XX<br>
+                    Email: your-email@example.com<br>
+                    Адреса: Вкажіть адресу друкарні
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 PRINT STUDIO. Усі права захищені.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

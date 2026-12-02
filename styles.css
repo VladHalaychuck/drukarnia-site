@@ -1,0 +1,416 @@
+
+/* ОСНОВНІ НАЛАШТУВАННЯ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f8f3;
+    color: #202820;
+    line-height: 1.6;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #b7e45b;
+    color: #202820;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a1d344;
+    transform: translateY(-2px);
+}
+
+/* ШАПКА САЙТУ */
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #e9e9e2;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navigation {
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #8abf35;
+}
+
+.navigation nav {
+    display: flex;
+    gap: 27px;
+}
+
+.navigation nav a {
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.navigation nav a:hover {
+    color: #80ad32;
+}
+
+.nav-button {
+    padding: 10px 17px;
+    border: 1px solid #202820;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ГОЛОВНИЙ ЕКРАН */
+
+.hero {
+    background: #e9efdf;
+    padding: 100px 0;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.hero-text {
+    max-width: 570px;
+}
+
+.eyebrow {
+    color: #789d36;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #80ad32;
+}
+
+.hero-description {
+    max-width: 480px;
+    color: #667064;
+    margin-bottom: 30px;
+}
+
+.hero-card {
+    width: 350px;
+    height: 390px;
+    flex-shrink: 0;
+    background: #202d25;
+    padding: 20px;
+    transform: rotate(3deg);
+    box-shadow: 20px 20px 0 #c5d6ae;
+}
+
+.hero-card-inner {
+    height: 100%;
+    border: 1px solid #71816e;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: #b7e45b;
+}
+
+.hero-card-inner span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hero-card-inner strong {
+    font-size: 58px;
+    line-height: 0.95;
+}
+
+.hero-card-inner p {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* СЕКЦІЇ */
+
+.section {
+    padding: 90px 0;
+}
+
+.section h2,
+.order-section h2 {
+    font-size: 38px;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+}
+
+.section-description {
+    max-width: 680px;
+    color: #687067;
+}
+
+.section-light {
+    background: #eeefe8;
+}
+
+/* КАРТКИ */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 7px;
+    min-height: 210px;
+    transition: 0.3s;
+}
+
+.service-card:hover,
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-number {
+    color: #8abf35;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.service-card h3 {
+    margin: 22px 0 12px;
+    font-size: 19px;
+}
+
+.service-card p,
+.product-info p {
+    color: #777f74;
+    font-size: 14px;
+}
+
+/* КАТАЛОГ */
+
+.product-card {
+    background: #ffffff;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.product-visual {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 70px;
+    font-weight: 900;
+}
+
+.visual-green {
+    background: #dce9c9;
+    color: #53772c;
+}
+
+.visual-orange {
+    background: #f0d9bc;
+    color: #a66b32;
+}
+
+.visual-dark {
+    background: #303b35;
+    color: #b7e45b;
+}
+
+.product-info {
+    padding: 24px;
+}
+
+.product-info h3 {
+    margin-bottom: 8px;
+}
+
+.product-info a {
+    display: inline-block;
+    margin-top: 18px;
+    color: #6d9b29;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ФОРМА ЗАМОВЛЕННЯ */
+
+.order-section {
+    background: #202d25;
+    color: #ffffff;
+}
+
+.order-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.order-section > .container > div p:not(.eyebrow) {
+    color: #c0c9bd;
+    max-width: 400px;
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.order-form label {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #566357;
+    border-radius: 5px;
+    background: #ffffff;
+    color: #202820;
+    font: inherit;
+}
+
+.order-form textarea {
+    resize: vertical;
+}
+
+.order-form .button {
+    margin-top: 12px;
+}
+
+.form-status {
+    color: #b7e45b;
+    font-size: 14px;
+}
+
+/* ПІДВАЛ */
+
+.footer {
+    padding: 25px 0;
+    background: #17211b;
+    color: #aeb8ad;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* АДАПТАЦІЯ ДЛЯ ПЛАНШЕТІВ І ТЕЛЕФОНІВ */
+
+@media (max-width: 800px) {
+    .navigation {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .navigation nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-card {
+        width: min(350px, 100%);
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .order-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 550px) {
+    .hero {
+        padding: 65px 0;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .section h2,
+    .order-section h2 {
+        font-size: 30px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-card {
+        height: 320px;
+    }
+
+    .hero-card-inner strong {
+        font-size: 48px;
+    }
+
+    .nav-button {
+        font-size: 12px;
+    }
+}
