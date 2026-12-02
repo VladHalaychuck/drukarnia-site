@@ -98,34 +98,43 @@ a {
 
 /* ГОЛОВНИЙ ЕКРАН */
 
+
+/* ГОЛОВНИЙ ЕКРАН */
+
 .hero {
-    background: #e9efdf;
-    padding: 100px 0;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(183, 228, 91, 0.22), transparent 30%),
+        linear-gradient(135deg, #edf2e5, #e4ebd9);
+    padding: 110px 0;
+    overflow: hidden;
 }
 
 .hero-content {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 60px;
+    gap: 70px;
 }
 
 .hero-text {
-    max-width: 570px;
+    max-width: 600px;
 }
 
-.eyebrow {
-    color: #789d36;
-    font-size: 12px;
-    font-weight: bold;
+.hero .eyebrow {
+    display: inline-block;
+    padding: 8px 13px;
+    background: rgba(128, 173, 50, 0.12);
+    border-radius: 30px;
+    color: #668d2b;
+    font-size: 11px;
     letter-spacing: 2px;
-    margin-bottom: 17px;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 6vw, 65px);
-    line-height: 1.08;
-    letter-spacing: -2px;
+    font-size: clamp(42px, 6vw, 70px);
+    line-height: 1.05;
+    letter-spacing: -3px;
     margin-bottom: 25px;
 }
 
@@ -134,25 +143,39 @@ a {
 }
 
 .hero-description {
-    max-width: 480px;
-    color: #667064;
-    margin-bottom: 30px;
+    max-width: 470px;
+    color: #626d5e;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.hero .button {
+    padding: 16px 28px;
+    border-radius: 7px;
+    box-shadow: 0 7px 18px rgba(128, 173, 50, 0.2);
 }
 
 .hero-card {
-    width: 350px;
-    height: 390px;
+    width: 360px;
+    height: 410px;
     flex-shrink: 0;
     background: #202d25;
-    padding: 20px;
-    transform: rotate(3deg);
-    box-shadow: 20px 20px 0 #c5d6ae;
+    padding: 22px;
+    transform: rotate(4deg);
+    border-radius: 5px;
+    box-shadow: 22px 22px 0 rgba(128, 173, 50, 0.25);
+    transition: transform 0.4s ease;
+}
+
+.hero-card:hover {
+    transform: rotate(0deg) translateY(-5px);
 }
 
 .hero-card-inner {
     height: 100%;
     border: 1px solid #71816e;
-    padding: 25px;
+    padding: 28px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -160,13 +183,15 @@ a {
 }
 
 .hero-card-inner span {
-    font-size: 18px;
+    font-size: 19px;
     font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .hero-card-inner strong {
-    font-size: 58px;
+    font-size: 62px;
     line-height: 0.95;
+    letter-spacing: -3px;
 }
 
 .hero-card-inner p {
