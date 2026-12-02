@@ -102,9 +102,13 @@ document.addEventListener("DOMContentLoaded", function () {
                 productSelect.value = button.dataset.product;
             }
 
-            document.getElementById("order").scrollIntoView({
-                behavior: "smooth"
-            });
+           const orderSection = document.getElementById("order");
+
+if (orderSection) {
+    orderSection.scrollIntoView({
+        behavior: "smooth"
+    });
+}
         });
     });
 
@@ -153,5 +157,6 @@ document.addEventListener("DOMContentLoaded", function () {
             window.location.href = mailtoLink;
         });
     }
+
 
 });

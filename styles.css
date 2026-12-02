@@ -622,9 +622,16 @@ a {
 /* РОЗШИРЕНИЙ КАТАЛОГ */
 
 .catalog-controls {
-    display: flex;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
     gap: 15px;
-    margin: 35px 0;
+    margin-bottom: 35px;
+}
+
+@media (max-width: 700px) {
+    .catalog-controls {
+        grid-template-columns: 1fr;
+    }
 }
 
 .catalog-controls input,
@@ -778,4 +785,75 @@ a {
 .product-card[hidden],
 .catalog-empty[hidden] {
     display: none !important;
+}
+
+/* ========================================
+   СТОРІНКА ПОСЛУГ
+======================================== */
+
+.service-link {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--accent, #a4d65e);
+    font-weight: 700;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.service-link:hover {
+    opacity: 0.7;
+}
+
+.service-card {
+    height: 100%;
+}
+
+.service-card p {
+    line-height: 1.7;
+}
+
+.service-card h3 {
+    margin-bottom: 14px;
+}
+
+@media (max-width: 700px) {
+    .service-link {
+        margin-top: 12px;
+    }
+}
+
+/* Покращена кнопка переходу до каталогу */
+.order-section .order-content > div:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.order-section .order-content > div:last-child .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 220px;
+    min-height: 58px;
+    padding: 16px 28px;
+    border-radius: 12px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.order-section .order-content > div:last-child .button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 700px) {
+    .order-section .order-content > div:last-child {
+        justify-content: flex-start;
+    }
+
+    .order-section .order-content > div:last-child .button {
+        width: 100%;
+    }
 }

@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контактна інформація друкарні PRINT STUDIO.">
+    <title>Контакти — PRINT STUDIO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navigation">
+            <a href="index.html" class="logo">PRINT<span>STUDIO</span></a>
+
+            <nav>
+                <a href="index.html#about">Про нас</a>
+                <a href="services.html">Послуги</a>
+                <a href="products.html">Каталог</a>
+                <a href="contacts.html">Контакти</a>
+            </nav>
+
+            <a href="products.html#order" class="nav-button">Замовити друк</a>
+        </div>
+    </header>
+
+    
+<main>
+    <section class="section">
+        <div class="container">
+            <p class="eyebrow">МИ НА ЗВ'ЯЗКУ</p>
+            <h1>Контакти</h1>
+            <p>Маєте запитання або бажаєте замовити друк? Зв'яжіться з нами зручним для вас способом.</p>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Телефон</h3>
+                    <p>+380 XX XXX XX XX</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Електронна пошта</h3>
+                    <p>info@printstudio.ua</p>
+                </div>
+
+                <div class="service-card">
+                    <h3>Адреса</h3>
+                    <p>Вкажіть адресу вашої друкарні</p>
+                </div>
+            </div>
+        </div>
+    
+<div class="order-content" style="margin-top: 60px;">
+    <div>
+        <p class="eyebrow">НАПИШІТЬ НАМ</p>
+        <h2>Залишилися запитання?</h2>
+        <p>Заповніть форму, і ми зможемо зв'язатися з вами для уточнення деталей.</p>
+    </div>
+
+    
+<form class="order-form"
+      id="contactForm"
+      action="https://formsubmit.co/printstudiodrukarnia@gmail.com"
+      method="POST">
+
+    <input type="hidden" name="_subject" value="Нове повідомлення з PRINT STUDIO">
+    <input type="hidden" name="_template" value="table">
+
+    <label for="contactName">Ваше ім'я</label>
+    <input type="text" id="contactName" name="name"
+           placeholder="Введіть ваше ім'я" required>
+
+    <label for="contactPhone">Номер телефону</label>
+    <input type="tel" id="contactPhone" name="phone"
+           placeholder="+380..." required>
+
+    <label for="contactMessage">Повідомлення</label>
+    <textarea id="contactMessage" name="message"
+              placeholder="Напишіть ваше повідомлення..."
+              rows="5" required></textarea>
+
+    <button type="submit" class="button">
+        Надіслати повідомлення
+    </button>
+</form>
+
+</div>
+
+    </section>
+</main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 PRINT STUDIO. Усі права захищені.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

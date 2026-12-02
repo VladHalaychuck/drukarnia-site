@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Каталог поліграфічної продукції PRINT STUDIO.">
+    <title>Каталог продукції — PRINT STUDIO</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container navigation">
+            <a href="index.html" class="logo">PRINT<span>STUDIO</span></a>
+
+            <nav>
+                <a href="index.html#about">Про нас</a>
+                <a href="index.html#services">Послуги</a>
+                <a href="products.html">Каталог</a>
+                <a href="index.html#contacts">Контакти</a>
+            </nav>
+
+            <a href="#order" class="nav-button">Замовити друк</a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="section" id="catalog">
+    <div class="container">
+        <p class="eyebrow">НАША ПРОДУКЦІЯ</p>
+        <h2>Каталог продукції</h2>
+
+        <p class="section-description">
+            Оберіть потрібну поліграфічну продукцію.
+            Знайдіть товар за назвою або скористайтеся категоріями.
+        </p>
+
+                <div class="catalog-controls">
+
+            <input
+                type="search"
+                id="catalogSearch"
+                placeholder="Пошук продукції..."
+                aria-label="Пошук продукції"
+            >
+
+            <select id="categoryFilter" aria-label="Категорія продукції">
+                <option value="all">Усі категорії</option>
+                <option value="advertising">Рекламна продукція</option>
+                <option value="business">Ділова продукція</option>
+                <option value="print">Друкована продукція</option>
+            </select>
+
+            <select id="catalogSort" aria-label="Сортування продукції">
+                <option value="default">За замовчуванням</option>
+                <option value="asc">За назвою: А–Я</option>
+                <option value="desc">За назвою: Я–А</option>
+            </select>
+
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid">
+
+            <article class="product-card" data-category="business">
+                <div class="product-visual visual-green">
+                    <span>01</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Ділова продукція</span>
+                    <h3>Візитки</h3>
+                    <p>Представницькі картки для знайомства та ділового спілкування.</p>
+                    <button class="product-order" data-product="Візитки">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="advertising">
+                <div class="product-visual visual-orange">
+                    <span>02</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Рекламна продукція</span>
+                    <h3>Флаєри</h3>
+                    <p>Компактні рекламні матеріали для акцій, заходів та пропозицій.</p>
+                    <button class="product-order" data-product="Флаєри">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="advertising">
+                <div class="product-visual visual-dark">
+                    <span>03</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Рекламна продукція</span>
+                    <h3>Плакати</h3>
+                    <p>Друк рекламних, інформаційних та презентаційних плакатів.</p>
+                    <button class="product-order" data-product="Плакати">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="print">
+                <div class="product-visual visual-blue">
+                    <span>04</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Друкована продукція</span>
+                    <h3>Буклети</h3>
+                    <p>Інформаційні та рекламні буклети для представлення компанії.</p>
+                    <button class="product-order" data-product="Буклети">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="print">
+                <div class="product-visual visual-purple">
+                    <span>05</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Друкована продукція</span>
+                    <h3>Листівки</h3>
+                    <p>Вітальні, інформаційні та рекламні листівки.</p>
+                    <button class="product-order" data-product="Листівки">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="business">
+                <div class="product-visual visual-yellow">
+                    <span>06</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Ділова продукція</span>
+                    <h3>Календарі</h3>
+                    <p>Настільні та настінні календарі з індивідуальним дизайном.</p>
+                    <button class="product-order" data-product="Календарі">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="print">
+                <div class="product-visual visual-red">
+                    <span>07</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Друкована продукція</span>
+                    <h3>Брошури</h3>
+                    <p>Багатосторінкові видання для презентацій та інформації.</p>
+                    <button class="product-order" data-product="Брошури">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="business">
+                <div class="product-visual visual-teal">
+                    <span>08</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Ділова продукція</span>
+                    <h3>Бланки</h3>
+                    <p>Фірмові бланки для документів та ділового листування.</p>
+                    <button class="product-order" data-product="Бланки">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="advertising">
+                <div class="product-visual visual-pink">
+                    <span>09</span>
+                </div>
+                <div class="product-info">
+                    <span class="product-category">Рекламна продукція</span>
+                    <h3>Наклейки</h3>
+                    <p>Інформаційні та декоративні наклейки різних форматів.</p>
+                    <button class="product-order" data-product="Наклейки">
+                        Замовити →
+                    </button>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="catalogEmpty" class="catalog-empty" hidden>
+            На жаль, продукції за вашим запитом не знайдено.
+        </p>
+
+    </div>
+</section>
+
+<!-- ФОРМА ЗАМОВЛЕННЯ МАЄ БУТИ ОКРЕМОЮ СЕКЦІЄЮ -->
+
+<section class="section order-section" id="order">
+    <!-- Тут залишається твоя форма замовлення -->
+</section>
+
+<section class="section order-section" id="order">
+            <div class="container order-content">
+                <div>
+                    <p class="eyebrow">ЗАМОВЛЕННЯ</p>
+                    <h2>Маєте ідею?<br>Обговорімо її!</h2>
+                    <p>Залиште заявку, і ми зможемо обговорити деталі вашого замовлення.</p>
+                </div>
+
+                <form id="orderForm" class="order-form">
+                    <label for="name">Ваше ім'я</label>
+                    <input type="text" id="name" name="name" placeholder="Введіть ім'я" required>
+
+                    <label for="phone">Телефон або електронна пошта</label>
+                    <input type="text" id="phone" name="phone" placeholder="Ваші контакти" required>
+
+                    <label for="product">Що бажаєте замовити?</label>
+
+<select id="product" name="product" required>
+    <option value="">Оберіть продукцію</option>
+    <option value="Візитки">Візитки</option>
+    <option value="Флаєри">Флаєри</option>
+    <option value="Плакати">Плакати</option>
+    <option value="Буклети">Буклети</option>
+    <option value="Листівки">Листівки</option>
+    <option value="Календарі">Календарі</option>
+    <option value="Брошури">Брошури</option>
+    <option value="Бланки">Бланки</option>
+    <option value="Наклейки">Наклейки</option>
+    <option value="Інше">Інше</option>
+</select>
+
+
+                    <label for="message">Деталі замовлення</label>
+                    <textarea id="message" name="message" rows="4"
+                        placeholder="Опишіть ваше замовлення"></textarea>
+
+                    <button type="submit" class="button">Надіслати заявку</button>
+                    <p id="formStatus" class="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 PRINT STUDIO. Усі права захищені.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
